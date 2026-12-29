@@ -21,6 +21,7 @@ Funding opportunities for students and postdocs within and beyond UF
 | Deadline  | Founder | Link and details |
 | ------------- | ------------- | ------------- |
 | Rolling  | Burroughs Wellcome Fund  | https://www.bwfund.org/grants/postdoctoral-fellows/|
+| Dec 3 | Simons Postdoctoral Fellowships in Plant Biology | https://www.simonsfoundation.org/funding/simons-postdoctoral-fellowships-in-plant-biology-2027/ |
 
 ## Undergrad
 
