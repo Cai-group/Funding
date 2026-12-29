@@ -1,7 +1,7 @@
 # Funding
 Funding opportunities for students and postdocs within and beyond UF
 
-## Graduate
+## Graduate funding
 | Deadline  | Founder | Link and details |
 | ------------- | ------------- | ------------- |
 | Feb 28  | SSB GSRA  | [link](https://www.systbio.org/graduate-student-research-awards.html#:~:text=The%20Society%20of%20Systematic%20Biologists,field%20collection%20sites%20or%20museums) $1000 - $3000 and can be used up to the end of the awardee's studies. |
@@ -10,6 +10,12 @@ Funding opportunities for students and postdocs within and beyond UF
 | Mar 18 | CLAS graduate student travel award | Nomination-based; $400+$250 |
 | Early November | Smithsonian ForestGEO | Up to 15k for performing research in ForestGEO field sites https://forestgeo.si.edu/training-and-fellowships/awards-program |
 | Mid November | Lewis and Clark Fund for Exploration and Field Research| $5000 https://www.amphilsoc.org/grants/lewis-and-clark-fund-exploration-and-field-research |
+
+## Graduate awards
+| Deadline  | Founder | Link and details |
+| ------------- | ------------- | ------------- |
+| July 15, One year within PhD degree date | The Science & SciLifeLab Prize for Young Scientists| $30k plus publishing an essay in Science plus shake the hand of The King of Sweden |
+| Nov1, 3~5 years after PhD defense | New Phytologist Tansley Medal| £2k plus publish a Tansley insight in New Phytologist |
 
 ## Postdoc
 | Deadline  | Founder | Link and details |
